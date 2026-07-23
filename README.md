@@ -1,7 +1,5 @@
 # VQ-VAE Tabanlı Görüntü Sıkıştırma — Yöntem 1 (Temel Model)
 
-**Gülnihal Vurat**
-
 Bu depo, VQ-VAE (Vector Quantized Variational AutoEncoder) mimarisine dayalı, uçtan uca çalışan ve **gerçek bir sıkıştırma oranı** üreten bir görüntü sıkıştırma modelini içerir. Model, öğrenilen bir kod kitabı (codebook) ile görüntüleri ayrık indekslere dönüştürür, bu indeksleri bir Transformer tabanlı entropi modeliyle aritmetik kodlamadan geçirerek nihai bit akışını oluşturur.
 
 Bu, aynı mimarinin daha deneysel bir varyantı olan [Yöntem 2 (Gelişmiş Model)](https://github.com/<kullanici-adi>/vq-compress-yontem-2) ile karşılaştırmalı olarak geliştirilmiştir; bu depoda pratik/dağıtılabilir sürüm yer almaktadır.
